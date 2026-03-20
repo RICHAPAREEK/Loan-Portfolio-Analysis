@@ -36,20 +36,7 @@ Loan_Portfolio_Analysis/
 └── outputs/                        # Exported charts and reports (optional)
 ```
 
----
 
-## ⚙️ How to Run
-
-1. Upload `loan_portfolio_data.csv` to your SAS Studio home directory inside a folder named **`Loan Portfolio`**
-2. Open `Loan_Portfolio_Analysis.sas` in SAS Studio
-3. Update the **libname path** on line 1 to match your SAS home directory:
-   ```sas
-   libname port '/your/sas/home/path/Loan Portfolio';
-   ```
-4. Click **Run All** — the program executes all 13 steps sequentially
-5. Charts appear in the Output panel. Executive Summary prints at the end
-
----
 
 ## 📋 What This Project Covers
 
@@ -228,9 +215,8 @@ Single-view table of **9 key portfolio KPIs** — the exact format a bank MD/CEO
 
 ## 👤 Author
 
-**[Your Name]**
-- LinkedIn: [your-linkedin-url]
-- Email: [your-email]
+**[Richa Pareek]**
+
 
 ---
 
