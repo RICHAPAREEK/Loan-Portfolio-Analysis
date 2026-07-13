@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_stress_test",
+  "source_file": "Loan_Portfolio_Analysis_.sas",
+  "source_blob_sha": "c3325a99a2ce6ec46de3b11fd6f11566321a42e5",
+  "source_commit": "91eb457aff192cccb1ac2f7aba133c98c7bebbdc",
+  "notes": "Step 10 stress-test: PROC SQL builds stress_base, then a DATA step emits 4 what-if NPA scenarios via repeated OUTPUT (LGD=45%); PROC PRINT shows expected loss per scenario."
+}

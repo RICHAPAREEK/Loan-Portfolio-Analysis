@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-07-13T08:16:29Z",
+  "_captured_run_id": "r_cfcc82ee84ac4b2c8ba852bcbd90f30a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote feature_data (25 rows, 32 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

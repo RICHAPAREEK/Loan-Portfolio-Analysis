@@ -1,0 +1,6 @@
+   health_grade  loan_count  outstanding_bn  avg_score  npa_rate
+---------------  ----------  --------------  ---------  --------
+  A — Excellent           9            0.01       90.2      0.00
+       B — Good           9            0.01       77.0     11.11
+       C — Fair           6            0.01       60.8     16.67
+      D — Watch           1            0.00       43.0      0.00

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_health_score",
+  "source_file": "Loan_Portfolio_Analysis_.sas",
+  "source_blob_sha": "c3325a99a2ce6ec46de3b11fd6f11566321a42e5",
+  "source_commit": "91eb457aff192cccb1ac2f7aba133c98c7bebbdc",
+  "notes": "Step 11 composite portfolio health score DATA step (credit/DPD/DTI/LTV components -> 0-100 score -> A-E grade) + distribution PROC SQL, run verbatim against the 25-row real sample."
+}

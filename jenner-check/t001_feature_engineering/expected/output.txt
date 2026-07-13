@@ -1,0 +1,15 @@
+                            Feature Engineering — EMI / DTI / LTV / DPD Buckets / Risk Bands                            
+
+ loan_id       loan_type  loan_amount               emi           dti           ltv  utilization_rate       dpd_bucket  npa_flag  stressed_flag  risk_band    ltv_band
+LN000001  Personal Loan        102000              8500  0.0683279743             .      0.5882352941  1_Current               0              0  Medium     Unsecured
+LN000002  Education Loan       920000   10952.380952381    0.04188291             .      0.4967391304  1_Current               0              0  Low        Unsecured
+LN000003  Auto Loan           1259000  26229.1666666667  0.1353414173  1.1744402985                 0  1_Current               0              0  Low        High Risk
+LN000004  Auto Loan           1217000  20283.3333333333  0.1501357019  0.8404696133      0.3114215283  1_Current               0              0  Low        Caution
+LN000005  Home Loan           6943000  38572.2222222222  0.6112871985  0.6089282582       0.813913294  1_Current               0              0  High       Moderate
+LN000006  Home Loan           7866000             65550  1.2116451017  0.5710344828      0.7351894228  1_Current               0              0  Low        Safe
+LN000007  Home Loan           7973000  26576.6666666667  0.0665248227  0.5351725064      0.4007274552  1_Current               0              0  Medium     Safe
+LN000008  Business Loan       2347000  65194.4444444444  0.7040436765  0.6978887898      0.3566254793  1_Current               0              0  Medium     Moderate
+LN000009  Auto Loan            903000  12541.6666666667  0.2623779637       1.12875      0.6168327796  3_SMA-2 (31-60)         0              1  Low        High Risk
+LN000010  Auto Loan            898000  18708.3333333333  0.1733858511  1.1086419753      0.3908685969  1_Current               0              0  Medium     High Risk
+
+... 15 more observations (showing 10 of 25)
