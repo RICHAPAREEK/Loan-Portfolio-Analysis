@@ -1,0 +1,10 @@
+total_loans  unique_customers  portfolio_value_bn  outstanding_bn  avg_loan_size  avg_interest_rate  avg_credit_score  npa_rate_pct
+-----------  ----------------  ------------------  --------------  -------------  -----------------  ----------------  ------------
+         25                25                0.07            0.03      2,860,480              12.35             708.9          8.00
+     loan_type  loan_count  exposure_bn  outstanding_bn  avg_rate  npa_rate
+--------------  ----------  -----------  --------------  --------  --------
+     Home Loan          10         0.06            0.03      9.85     20.00
+ Business Loan           2         0.01            0.00     15.31      0.00
+     Auto Loan           5         0.00            0.00     11.38      0.00
+ Personal Loan           6         0.00            0.00     16.68      0.00
+Education Loan           2         0.00            0.00     11.32      0.00

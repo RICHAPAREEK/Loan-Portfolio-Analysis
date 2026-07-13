@@ -1,0 +1,10 @@
+npa_count  npa_rate_pct  npa_outstanding_bn  gnpa_ratio_pct
+---------  ------------  ------------------  --------------
+        2          8.00               0.007           23.19
+     loan_type  total_loans  npa_loans  npa_rate_pct  npa_value_bn
+--------------  -----------  ---------  ------------  ------------
+     Home Loan           10          2         20.00         0.007
+ Personal Loan            6          0          0.00         0.000
+Education Loan            2          0          0.00         0.000
+     Auto Loan            5          0          0.00         0.000
+ Business Loan            2          0          0.00         0.000

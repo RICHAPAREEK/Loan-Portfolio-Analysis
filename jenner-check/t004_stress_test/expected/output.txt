@@ -1,0 +1,7 @@
+                         Stress Test — Expected Loss Under Different NPA Scenarios (LGD = 45%)                          
+
+        scenario  assumed_npa_rate  npa_value  expected_loss
+Base Case                     8.00  7,415,000          0.003
+Mild Stress +2%              10.00  3,197,800          0.001
+Moderate +5%                 13.00  4,157,140          0.002
+Severe +10%                  18.00  5,756,040          0.003

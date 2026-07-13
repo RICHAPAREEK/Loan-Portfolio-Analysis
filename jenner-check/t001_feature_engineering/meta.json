@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_feature_engineering",
+  "source_file": "Loan_Portfolio_Analysis_.sas",
+  "source_blob_sha": "c3325a99a2ce6ec46de3b11fd6f11566321a42e5",
+  "source_commit": "91eb457aff192cccb1ac2f7aba133c98c7bebbdc",
+  "notes": "Step 3 feature-engineering DATA step (EMI/DTI/LTV/utilization, DPD aging buckets, NPA/stressed flags, credit & LTV risk bands) run verbatim; seeded with 25 real rows sampled from loan_portfolio_data.csv read via inline DATALINES; PROC PRINT observes the derived columns."
+}
